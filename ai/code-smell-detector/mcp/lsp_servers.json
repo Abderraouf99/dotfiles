@@ -1,0 +1,173 @@
+{
+  "languages": {
+    "dart": {
+      "extensions": [".dart"],
+      "rootMarkers": ["pubspec.yaml", "analysis_options.yaml"],
+      "servers": [
+        ["dart", "language-server", "--protocol=lsp"]
+      ],
+      "installHint": "Install the Dart or Flutter SDK (includes `dart language-server`)."
+    },
+    "python": {
+      "extensions": [".py", ".pyi"],
+      "rootMarkers": ["pyproject.toml", "setup.py", "setup.cfg", "requirements.txt", "pyrightconfig.json"],
+      "servers": [
+        ["basedpyright-langserver", "--stdio"],
+        ["pyright-langserver", "--stdio"],
+        ["pylsp"],
+        ["jedi-language-server"]
+      ],
+      "installHint": "Install pyright (`npm i -g pyright` or `pip install pyright`), basedpyright, or `pip install python-lsp-server`."
+    },
+    "typescript": {
+      "extensions": [".ts", ".tsx", ".mts", ".cts"],
+      "rootMarkers": ["tsconfig.json", "package.json"],
+      "servers": [
+        ["typescript-language-server", "--stdio"],
+        ["vtsls", "--stdio"]
+      ],
+      "installHint": "Install with `npm i -g typescript typescript-language-server`."
+    },
+    "javascript": {
+      "extensions": [".js", ".jsx", ".mjs", ".cjs"],
+      "rootMarkers": ["jsconfig.json", "tsconfig.json", "package.json"],
+      "servers": [
+        ["typescript-language-server", "--stdio"],
+        ["vtsls", "--stdio"]
+      ],
+      "installHint": "Install with `npm i -g typescript typescript-language-server`."
+    },
+    "rust": {
+      "extensions": [".rs"],
+      "rootMarkers": ["Cargo.toml"],
+      "servers": [
+        ["rust-analyzer"]
+      ],
+      "installHint": "Install via `rustup component add rust-analyzer`."
+    },
+    "go": {
+      "extensions": [".go"],
+      "rootMarkers": ["go.work", "go.mod"],
+      "servers": [
+        ["gopls"]
+      ],
+      "installHint": "Install via `go install golang.org/x/tools/gopls@latest`."
+    },
+    "c": {
+      "extensions": [".c", ".h"],
+      "rootMarkers": ["compile_commands.json", "CMakeLists.txt", "Makefile", "meson.build"],
+      "servers": [
+        ["clangd"]
+      ],
+      "installHint": "Install LLVM/clangd (`brew install llvm` or OS package manager)."
+    },
+    "cpp": {
+      "extensions": [".cc", ".cpp", ".cxx", ".hpp", ".hh", ".hxx"],
+      "rootMarkers": ["compile_commands.json", "CMakeLists.txt", "Makefile", "meson.build"],
+      "servers": [
+        ["clangd"]
+      ],
+      "installHint": "Install LLVM/clangd (`brew install llvm` or OS package manager)."
+    },
+    "swift": {
+      "extensions": [".swift"],
+      "rootMarkers": ["Package.swift", "*.xcodeproj", "*.xcworkspace"],
+      "servers": [
+        ["sourcekit-lsp"]
+      ],
+      "installHint": "Included with Xcode / Swift toolchain (`sourcekit-lsp`)."
+    },
+    "java": {
+      "extensions": [".java"],
+      "rootMarkers": ["pom.xml", "build.gradle", "build.gradle.kts", "settings.gradle"],
+      "servers": [
+        ["jdtls"]
+      ],
+      "installHint": "Install Eclipse JDT Language Server (`brew install jdtls`)."
+    },
+    "kotlin": {
+      "extensions": [".kt", ".kts"],
+      "rootMarkers": ["build.gradle.kts", "build.gradle", "settings.gradle.kts", "pom.xml"],
+      "servers": [
+        ["kotlin-language-server"]
+      ],
+      "installHint": "Install `kotlin-language-server` (`brew install kotlin-language-server`)."
+    },
+    "csharp": {
+      "extensions": [".cs"],
+      "rootMarkers": ["*.sln", "*.csproj"],
+      "servers": [
+        ["csharp-ls"],
+        ["OmniSharp", "-lsp"]
+      ],
+      "installHint": "Install via `dotnet tool install --global csharp-ls`."
+    },
+    "ruby": {
+      "extensions": [".rb", ".rake"],
+      "rootMarkers": ["Gemfile", ".ruby-version"],
+      "servers": [
+        ["ruby-lsp"],
+        ["solargraph", "stdio"]
+      ],
+      "installHint": "Install via `gem install ruby-lsp` or `gem install solargraph`."
+    },
+    "php": {
+      "extensions": [".php"],
+      "rootMarkers": ["composer.json"],
+      "servers": [
+        ["phpactor", "language-server"],
+        ["intelephense", "--stdio"]
+      ],
+      "installHint": "Install `phpactor` or `npm i -g intelephense`."
+    },
+    "lua": {
+      "extensions": [".lua"],
+      "rootMarkers": [".luarc.json", ".luarc.jsonc", "init.lua"],
+      "servers": [
+        ["lua-language-server"]
+      ],
+      "installHint": "Install via `brew install lua-language-server`."
+    },
+    "zig": {
+      "extensions": [".zig"],
+      "rootMarkers": ["build.zig", "build.zig.zon"],
+      "servers": [
+        ["zls"]
+      ],
+      "installHint": "Install `zls` (`brew install zls`)."
+    },
+    "elixir": {
+      "extensions": [".ex", ".exs"],
+      "rootMarkers": ["mix.exs"],
+      "servers": [
+        ["elixir-ls"],
+        ["lexical"]
+      ],
+      "installHint": "Install `elixir-ls` (`brew install elixir-ls`)."
+    },
+    "scala": {
+      "extensions": [".scala", ".sc"],
+      "rootMarkers": ["build.sbt", "build.sc", "pom.xml"],
+      "servers": [
+        ["metals"]
+      ],
+      "installHint": "Install Scala Metals (`cs install metals`)."
+    },
+    "haskell": {
+      "extensions": [".hs"],
+      "rootMarkers": ["stack.yaml", "cabal.project", "hie.yaml"],
+      "servers": [
+        ["haskell-language-server-wrapper", "--lsp"]
+      ],
+      "installHint": "Install via `ghcup install hls`."
+    },
+    "ocaml": {
+      "extensions": [".ml", ".mli"],
+      "rootMarkers": ["dune-project"],
+      "servers": [
+        ["ocamllsp"]
+      ],
+      "installHint": "Install via `opam install ocaml-lsp-server`."
+    }
+  }
+}

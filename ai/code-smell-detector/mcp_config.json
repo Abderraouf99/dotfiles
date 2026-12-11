@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "lsp": {
+      "command": "python3",
+      "args": [
+        "mcp/lsp_mcp_server.py"
+      ]
+    }
+  }
+}

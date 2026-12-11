@@ -1,0 +1,11 @@
+{
+  "name": "code-smell-detector",
+  "displayName": "Code Smell Detector",
+  "version": "1.0.0",
+  "description": "Language-agnostic, read-only code smell detection agent and audit skill based on Refactoring.Guru's 23-smell taxonomy, powered by a multi-language LSP MCP server for semantic code navigation.",
+  "suggestedPrompts": [
+    "Audit this codebase for code smells using LSP",
+    "Detect code smells in my uncommitted git changes",
+    "Inspect this module for Bloaters, Couplers, and Change Preventers"
+  ]
+}
