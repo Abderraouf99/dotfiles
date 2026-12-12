@@ -1,0 +1,11 @@
+{
+  "name": "ui-a11y-auditor",
+  "displayName": "UI Accessibility Auditor",
+  "version": "1.0.0",
+  "description": "Read-only interactive UI accessibility auditor that computes a 0-100 WCAG 2.1/2.2 POUR score. Launches and interacts with Web apps in a real browser (Chromium CDP / Firefox BiDi) and inspects live Flutter apps via Flutter DevTools / Dart VM Service.",
+  "suggestedPrompts": [
+    "Launch this app, interact with its UI, and evaluate its accessibility score",
+    "Audit this web app's WCAG 2.1/2.2 accessibility score across interactive states",
+    "Run a live Flutter DevTools accessibility audit and compute the accessibility score"
+  ]
+}

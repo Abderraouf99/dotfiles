@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "a11y": {
+      "command": "python3",
+      "args": [
+        "mcp/a11y_mcp_server.py"
+      ]
+    }
+  }
+}
